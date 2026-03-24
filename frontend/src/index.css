@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 210 35% 97%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 197 90% 40%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 204 28% 93%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 26% 93%;
+    --muted-foreground: 215 17% 38%;
+    --accent: 168 78% 33%;
+    --accent-foreground: 210 40% 98%;
+    --border: 214 28% 86%;
+    --input: 214 28% 90%;
+    --ring: 197 90% 40%;
+    --success: 153 69% 35%;
+    --warning: 38 92% 48%;
+    --danger: 0 80% 55%;
+    --info: 197 90% 40%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --background: 222 41% 7%;
+    --foreground: 210 40% 96%;
+    --card: 222 33% 10%;
+    --card-foreground: 210 40% 96%;
+    --popover: 222 33% 10%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 194 95% 54%;
+    --primary-foreground: 222 47% 10%;
+    --secondary: 222 24% 15%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 223 24% 14%;
+    --muted-foreground: 215 18% 72%;
+    --accent: 168 84% 40%;
+    --accent-foreground: 222 47% 10%;
+    --border: 220 22% 20%;
+    --input: 222 24% 15%;
+    --ring: 194 95% 54%;
+    --success: 153 76% 45%;
+    --warning: 40 94% 58%;
+    --danger: 0 86% 63%;
+    --info: 194 95% 54%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-body text-foreground antialiased transition-colors duration-300;
+    background-image:
+      radial-gradient(circle at 12% 10%, rgba(14, 165, 233, 0.14), transparent 26%),
+      radial-gradient(circle at 88% 12%, rgba(16, 185, 129, 0.12), transparent 22%),
+      radial-gradient(circle at 50% 100%, rgba(251, 146, 60, 0.07), transparent 32%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(241, 245, 249, 1));
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(circle at 16% 14%, rgba(6, 182, 212, 0.18), transparent 26%),
+      radial-gradient(circle at 84% 12%, rgba(16, 185, 129, 0.14), transparent 22%),
+      radial-gradient(circle at 50% 86%, rgba(249, 115, 22, 0.08), transparent 24%),
+      linear-gradient(180deg, rgba(8, 11, 19, 0.98), rgba(5, 8, 16, 1));
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .surface-panel {
+    @apply rounded-[30px] border border-border/70 shadow-[0_24px_60px_rgba(15,23,42,0.08)] backdrop-blur-xl dark:shadow-[0_24px_60px_rgba(2,6,23,0.5)];
+    background-color: hsl(var(--card) / 0.88);
+  }
+
+  .surface-panel-elevated {
+    @apply rounded-[30px] border border-border/70 shadow-[0_24px_80px_rgba(14,165,233,0.08)] backdrop-blur-xl dark:shadow-[0_24px_80px_rgba(2,6,23,0.58)];
+    background-color: hsl(var(--card) / 0.92);
+  }
+
+  .metric-tile {
+    @apply rounded-[28px] backdrop-blur-xl;
+  }
+
+  .grid-fade {
+    background-image: theme("backgroundImage.grid-fade");
+    background-size: 42px 42px;
+  }
+}
