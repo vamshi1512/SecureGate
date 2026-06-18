@@ -127,7 +127,7 @@ cd frontend && npm run test:e2e
 ## Developer Experience
 
 - `Makefile` targets for install, dev servers, test runs, build, and Docker Compose lifecycle
-- `.env.example` files in [/Users/burrivamshikrishna/Desktop/SecureGate/backend/.env.example](/Users/burrivamshikrishna/Desktop/SecureGate/backend/.env.example) and [/Users/burrivamshikrishna/Desktop/SecureGate/frontend/.env.example](/Users/burrivamshikrishna/Desktop/SecureGate/frontend/.env.example)
+- `.env.example` files in [backend/.env.example](backend/.env.example) and [frontend/.env.example](frontend/.env.example)
 - Docker Compose healthchecks for PostgreSQL, Redis, the FastAPI API, and the Nginx frontend
 - Explicit typed request contracts and validation tests for project registration, scan payloads, and finding workflow updates
 
